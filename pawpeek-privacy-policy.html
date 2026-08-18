@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PawPeek – Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f5f0;
+      color: #333;
+      line-height: 1.7;
+    }
+    header {
+      background-color: #e07b39;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 0.3rem; }
+    header p { font-size: 0.95rem; opacity: 0.9; }
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    h2 {
+      color: #e07b39;
+      margin-top: 1.8rem;
+      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+    }
+    p { margin-bottom: 0.8rem; }
+    ul {
+      margin: 0.5rem 0 0.8rem 1.5rem;
+    }
+    ul li { margin-bottom: 0.4rem; }
+    .effective-date {
+      background: #fef3ec;
+      border-left: 4px solid #e07b39;
+      padding: 0.8rem 1rem;
+      margin-bottom: 1.5rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.9rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🐾 PawPeek</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<div class="container">
+
+  <div class="effective-date">
+    <strong>Effective date:</strong> August 18, 2026 &nbsp;|&nbsp;
+    <strong>Developer:</strong> Etherean Solutions
+  </div>
+
+  <p>
+    Thank you for using PawPeek. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data. By using PawPeek, you agree to the practices described here.
+  </p>
+
+  <h2>1. Information We Collect</h2>
+
+  <p><strong>Pet photos</strong></p>
+  <p>
+    When you analyze a photo, the image is sent securely to our backend server and then forwarded to Google's Gemini AI for mood analysis. The photo is used only to generate the mood result and caption. We do not permanently store your photos on our servers.
+  </p>
+
+  <p><strong>Anonymous device identifier</strong></p>
+  <p>
+    PawPeek automatically generates a random anonymous ID for your device using Firebase Anonymous Authentication. This ID is never linked to your name, email, or any personal information. It is used only to track your card balance so you do not lose your remaining cards.
+  </p>
+
+  <p><strong>Card balance and purchase records</strong></p>
+  <p>
+    Your remaining card count is stored in our database (Google Firestore) linked to your anonymous ID. If you purchase additional cards through Google Play, we store the purchase token to verify and fulfill your order and to prevent duplicate grants.
+  </p>
+
+  <h2>2. Information We Do NOT Collect</h2>
+  <ul>
+    <li>Your name, email address, or phone number</li>
+    <li>Your device location</li>
+    <li>Your contacts or calendar</li>
+    <li>Any information about other apps on your device</li>
+  </ul>
+
+  <h2>3. How We Use Your Information</h2>
+  <ul>
+    <li>To analyze your pet photo and return a mood label and caption</li>
+    <li>To track and enforce your card balance (free + purchased)</li>
+    <li>To verify in-app purchases made through Google Play</li>
+  </ul>
+
+  <h2>4. Third-Party Services</h2>
+  <p>PawPeek uses the following third-party services, each with their own privacy policies:</p>
+  <ul>
+    <li><strong>Google Firebase</strong> (Anonymous Authentication, Cloud Functions, Firestore) — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></li>
+    <li><strong>Google Gemini AI</strong> (photo analysis) — <a href="https://ai.google.dev/gemini-api/terms" target="_blank">ai.google.dev/gemini-api/terms</a></li>
+    <li><strong>Google Play Billing</strong> (in-app purchases) — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
+  </ul>
+
+  <h2>5. Data Retention</h2>
+  <p>
+    Your anonymous ID and card balance are retained for as long as you use the app. If you uninstall the app and reinstall it, a new anonymous ID is created and the previous balance cannot be recovered. Purchase records are retained for fraud prevention purposes.
+  </p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>
+    PawPeek is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has submitted information through our app, please contact us and we will delete it promptly.
+  </p>
+
+  <h2>7. Data Security</h2>
+  <p>
+    All data transmitted between the app and our servers is encrypted using HTTPS. We use Google Firebase, which applies industry-standard security measures to protect stored data.
+  </p>
+
+  <h2>8. Your Rights</h2>
+  <p>Since PawPeek does not collect personal information, most data rights (access, correction, deletion) are satisfied automatically. However, if you have any concerns, you can:</p>
+  <ul>
+    <li>Uninstall the app to stop all data collection</li>
+    <li>Contact us to request deletion of any stored data associated with your anonymous ID</li>
+  </ul>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. We recommend reviewing this page periodically.
+  </p>
+
+  <h2>10. Contact Us</h2>
+  <p>
+    If you have any questions about this Privacy Policy, please contact us at:<br>
+    <strong>ibrahimgiki@gmail.com</strong>
+  </p>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Etherean Solutions. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
