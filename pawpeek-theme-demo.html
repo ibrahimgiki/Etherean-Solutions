@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PawPeek – Teal + Coral Theme Demo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --teal:        #00BFA5;
+      --teal-dark:   #00897B;
+      --teal-light:  #E0F7F4;
+      --coral:       #FF7043;
+      --coral-light: #FFF3F0;
+      --bg:          #F0FDFA;
+      --surface:     #FFFFFF;
+      --text:        #1A1A2E;
+      --text-sub:    #6B7280;
+      --divider:     #E5E7EB;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      background: #e8e8e8;
+      color: var(--text);
+      padding: 30px 20px;
+    }
+
+    h1 { text-align: center; margin-bottom: 6px; font-size: 1.5rem; color: #333; }
+    .subtitle { text-align: center; color: #666; margin-bottom: 40px; font-size: 0.9rem; }
+
+    /* ── Palette strip ── */
+    .palette {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+    .swatch {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .swatch-block {
+      width: 70px;
+      height: 70px;
+      border-radius: 14px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .swatch span { font-size: 0.72rem; color: #555; font-weight: 600; }
+
+    /* ── Phone frame ── */
+    .phones {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .phone-wrap { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .phone-label { font-size: 0.82rem; color: #555; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; }
+
+    .phone {
+      width: 270px;
+      height: 560px;
+      background: var(--surface);
+      border-radius: 36px;
+      border: 8px solid #222;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+    /* notch */
+    .phone::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 80px; height: 20px;
+      background: #222;
+      border-radius: 0 0 14px 14px;
+      z-index: 10;
+    }
+
+    /* ── Screen: Home ── */
+    .screen { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+
+    .top-bar {
+      background: linear-gradient(135deg, var(--teal-dark), var(--teal));
+      padding: 28px 16px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .app-name { color: white; font-size: 1.1rem; font-weight: 700; letter-spacing: 0.5px; }
+    .balance-chip {
+      background: rgba(255,255,255,0.2);
+      color: white;
+      font-size: 0.7rem;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+
+    .home-body {
+      flex: 1;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 14px;
+      gap: 14px;
+      overflow: hidden;
+    }
+
+    .upload-box {
+      width: 100%;
+      height: 160px;
+      border: 2.5px dashed var(--teal);
+      border-radius: 18px;
+      background: var(--teal-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .upload-icon { font-size: 2rem; }
+    .upload-text { font-size: 0.75rem; color: var(--teal-dark); font-weight: 600; }
+    .upload-sub { font-size: 0.65rem; color: var(--text-sub); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: white;
+      border: none;
+      border-radius: 14px;
+      padding: 12px 0;
+      width: 100%;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      cursor: pointer;
+    }
+
+    .recent-label {
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-sub);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .mini-cards { display: flex; gap: 8px; width: 100%; }
+    .mini-card {
+      flex: 1;
+      background: white;
+      border-radius: 12px;
+      padding: 10px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+    .mini-emoji { font-size: 1.4rem; }
+    .mini-mood { font-size: 0.6rem; font-weight: 700; color: var(--teal-dark); text-align: center; }
+    .mini-name { font-size: 0.55rem; color: var(--text-sub); }
+
+    /* ── Screen: Result card ── */
+    .result-body {
+      flex: 1;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 14px;
+      gap: 12px;
+      overflow: hidden;
+    }
+
+    .mood-card {
+      width: 100%;
+      border-radius: 20px;
+      background: linear-gradient(145deg, var(--teal), var(--coral));
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 20px rgba(0,191,165,0.3);
+    }
+    .card-pet-img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 3px solid rgba(255,255,255,0.6);
+      background: linear-gradient(135deg, #a8e6cf, #ffd3b6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+    }
+    .card-mood { color: white; font-size: 1rem; font-weight: 800; letter-spacing: 0.3px; }
+    .card-caption {
+      color: rgba(255,255,255,0.9);
+      font-size: 0.65rem;
+      text-align: center;
+      line-height: 1.5;
+      padding: 0 4px;
+    }
+    .card-tag {
+      background: rgba(255,255,255,0.25);
+      color: white;
+      font-size: 0.6rem;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+
+    .action-row { display: flex; gap: 8px; width: 100%; }
+    .btn-outline {
+      flex: 1;
+      border: 2px solid var(--teal);
+      background: white;
+      color: var(--teal);
+      border-radius: 12px;
+      padding: 9px 0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-coral {
+      flex: 1;
+      background: var(--coral);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      padding: 9px 0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .cards-left {
+      font-size: 0.68rem;
+      color: var(--text-sub);
+    }
+    .cards-left span { color: var(--teal-dark); font-weight: 700; }
+
+    /* ── Screen: Paywall ── */
+    .paywall-body {
+      flex: 1;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 14px;
+      gap: 10px;
+      overflow: hidden;
+    }
+    .paywall-icon { font-size: 2.5rem; margin-top: 6px; }
+    .paywall-title { font-size: 1rem; font-weight: 800; color: var(--text); text-align: center; }
+    .paywall-sub { font-size: 0.68rem; color: var(--text-sub); text-align: center; line-height: 1.5; }
+
+    .offer-box {
+      width: 100%;
+      background: white;
+      border: 2.5px solid var(--teal);
+      border-radius: 16px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 12px rgba(0,191,165,0.15);
+    }
+    .offer-left { display: flex; flex-direction: column; gap: 2px; }
+    .offer-cards { font-size: 0.85rem; font-weight: 800; color: var(--teal-dark); }
+    .offer-desc { font-size: 0.62rem; color: var(--text-sub); }
+    .offer-price {
+      background: linear-gradient(135deg, var(--teal), var(--coral));
+      color: white;
+      font-size: 0.85rem;
+      font-weight: 800;
+      padding: 8px 14px;
+      border-radius: 12px;
+    }
+
+    .perks { width: 100%; display: flex; flex-direction: column; gap: 5px; }
+    .perk { display: flex; align-items: center; gap: 6px; font-size: 0.65rem; color: var(--text-sub); }
+    .perk-dot { width: 7px; height: 7px; background: var(--teal); border-radius: 50%; flex-shrink: 0; }
+
+    .btn-buy {
+      width: 100%;
+      background: linear-gradient(135deg, var(--coral), #e64a19);
+      color: white;
+      border: none;
+      border-radius: 14px;
+      padding: 13px 0;
+      font-size: 0.85rem;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🐾 PawPeek — Teal + Coral Theme</h1>
+<p class="subtitle">Color scheme preview across key screens</p>
+
+<!-- Palette -->
+<div class="palette">
+  <div class="swatch">
+    <div class="swatch-block" style="background:#00BFA5;"></div>
+    <span>Teal<br>#00BFA5</span>
+  </div>
+  <div class="swatch">
+    <div class="swatch-block" style="background:#00897B;"></div>
+    <span>Teal Dark<br>#00897B</span>
+  </div>
+  <div class="swatch">
+    <div class="swatch-block" style="background:#E0F7F4;border:1px solid #ccc;"></div>
+    <span>Teal Light<br>#E0F7F4</span>
+  </div>
+  <div class="swatch">
+    <div class="swatch-block" style="background:#FF7043;"></div>
+    <span>Coral<br>#FF7043</span>
+  </div>
+  <div class="swatch">
+    <div class="swatch-block" style="background:#F0FDFA;border:1px solid #ccc;"></div>
+    <span>Background<br>#F0FDFA</span>
+  </div>
+</div>
+
+<!-- Phones -->
+<div class="phones">
+
+  <!-- HOME SCREEN -->
+  <div class="phone-wrap">
+    <div class="phone">
+      <div class="screen">
+        <div class="top-bar">
+          <div class="app-name">🐾 PawPeek</div>
+          <div class="balance-chip">9 cards left</div>
+        </div>
+        <div class="home-body">
+          <div class="upload-box">
+            <div class="upload-icon">📷</div>
+            <div class="upload-text">Tap to upload pet photo</div>
+            <div class="upload-sub">or take a new one</div>
+          </div>
+          <button class="btn-primary">✨ Analyze Mood</button>
+          <div class="recent-label">Recent Cards</div>
+          <div class="mini-cards">
+            <div class="mini-card">
+              <div class="mini-emoji">😸</div>
+              <div class="mini-mood">Pure Joy</div>
+              <div class="mini-name">Luna</div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-emoji">😴</div>
+              <div class="mini-mood">Sleepy & Cozy</div>
+              <div class="mini-name">Max</div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-emoji">🧐</div>
+              <div class="mini-mood">Curious</div>
+              <div class="mini-name">Bella</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="phone-label">Home Screen</div>
+  </div>
+
+  <!-- RESULT CARD -->
+  <div class="phone-wrap">
+    <div class="phone">
+      <div class="screen">
+        <div class="top-bar">
+          <div class="app-name">← Mood Card</div>
+          <div class="balance-chip">8 cards left</div>
+        </div>
+        <div class="result-body">
+          <div class="mood-card">
+            <div class="card-pet-img">🐱</div>
+            <div class="card-mood">Sleepy & Content</div>
+            <div class="card-caption">
+              Curled into the cushion with half-closed eyes — this cat has completely surrendered to nap time.
+            </div>
+            <div class="card-tag">🐾 PawPeek</div>
+          </div>
+          <div class="action-row">
+            <button class="btn-outline">💾 Save</button>
+            <button class="btn-coral">📤 Share</button>
+          </div>
+          <button class="btn-primary">📷 Analyze Another</button>
+          <div class="cards-left">You have <span>8 cards</span> remaining</div>
+        </div>
+      </div>
+    </div>
+    <div class="phone-label">Result Card</div>
+  </div>
+
+  <!-- PAYWALL -->
+  <div class="phone-wrap">
+    <div class="phone">
+      <div class="screen">
+        <div class="top-bar">
+          <div class="app-name">🐾 PawPeek</div>
+        </div>
+        <div class="paywall-body">
+          <div class="paywall-icon">🐾</div>
+          <div class="paywall-title">Get More Cards</div>
+          <div class="paywall-sub">You've used all your free cards.<br>Get 100 more to keep going!</div>
+          <div class="offer-box">
+            <div class="offer-left">
+              <div class="offer-cards">100 Cards</div>
+              <div class="offer-desc">One-time purchase · Never expires</div>
+            </div>
+            <div class="offer-price">$0.99</div>
+          </div>
+          <div class="perks">
+            <div class="perk"><div class="perk-dot"></div>Analyze any pet photo instantly</div>
+            <div class="perk"><div class="perk-dot"></div>AI-grounded mood + caption</div>
+            <div class="perk"><div class="perk-dot"></div>Shareable mood card every time</div>
+            <div class="perk"><div class="perk-dot"></div>Cards never expire</div>
+          </div>
+          <button class="btn-buy">Get 100 Cards — $0.99</button>
+        </div>
+      </div>
+    </div>
+    <div class="phone-label">Paywall</div>
+  </div>
+
+</div>
+
+</body>
+</html>
