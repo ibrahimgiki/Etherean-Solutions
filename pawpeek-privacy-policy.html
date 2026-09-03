@@ -8,12 +8,12 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: Arial, sans-serif;
-      background-color: #f9f5f0;
+      background-color: #fdf5f9;
       color: #333;
       line-height: 1.7;
     }
     header {
-      background-color: #e07b39;
+      background-color: #E91E8C;
       color: white;
       text-align: center;
       padding: 2rem 1rem;
@@ -29,7 +29,7 @@
       box-shadow: 0 4px 12px rgba(0,0,0,0.08);
     }
     h2 {
-      color: #e07b39;
+      color: #E91E8C;
       margin-top: 1.8rem;
       margin-bottom: 0.5rem;
       font-size: 1.15rem;
@@ -40,8 +40,8 @@
     }
     ul li { margin-bottom: 0.4rem; }
     .effective-date {
-      background: #fef3ec;
-      border-left: 4px solid #e07b39;
+      background: #fce4f3;
+      border-left: 4px solid #E91E8C;
       padding: 0.8rem 1rem;
       margin-bottom: 1.5rem;
       border-radius: 0 6px 6px 0;
@@ -65,7 +65,7 @@
 <div class="container">
 
   <div class="effective-date">
-    <strong>Effective date:</strong> August 18, 2026 &nbsp;|&nbsp;
+    <strong>Effective date:</strong> September 3, 2026 &nbsp;|&nbsp;
     <strong>Developer:</strong> Etherean Solutions
   </div>
 
@@ -77,70 +77,96 @@
 
   <p><strong>Pet photos</strong></p>
   <p>
-    When you analyze a photo, the image is sent securely to our backend server and then forwarded to Google for mood analysis. The photo is used only to generate the mood result and caption. We do not permanently store your photos on our servers.
+    When you analyze a photo, the image is sent securely to our backend and used only to generate the mood result and caption. We do not permanently store your photos on our servers.
   </p>
 
-  <p><strong>Anonymous device identifier</strong></p>
+  <p><strong>Account identifier</strong></p>
   <p>
-    PawPeek automatically generates a random anonymous ID for your device using Firebase Anonymous Authentication. This ID is never linked to your name, email, or any personal information. It is used only to track your card balance so you do not lose your remaining cards.
+    PawPeek assigns each user a unique account identifier. This is used to keep track of your card balance and activity across sessions. If you use the app without signing in, this identifier is tied only to your device and is not linked to any personal information.
+  </p>
+
+  <p><strong>Google account information (optional)</strong></p>
+  <p>
+    You may choose to sign in with your Google account. If you do, we receive your name, email address, and profile picture from Google. This information is used solely to identify your account so your balance and Peeks are preserved across devices and reinstalls. Signing in is entirely optional — you can use PawPeek without it.
   </p>
 
   <p><strong>Card balance and purchase records</strong></p>
   <p>
-    Your remaining card count is stored in our database (Google Firestore) linked to your anonymous ID. If you purchase additional cards through Google Play, we store the purchase token to verify and fulfill your order and to prevent duplicate grants.
+    Your remaining card count is stored securely in our database, linked to your account identifier. If you purchase additional cards through Google Play, we store a record of the purchase to verify and fulfill your order and to prevent duplicate grants.
   </p>
 
   <h2>2. Information We Do NOT Collect</h2>
   <ul>
-    <li>Your name, email address, or phone number</li>
     <li>Your device location</li>
     <li>Your contacts or calendar</li>
     <li>Any information about other apps on your device</li>
+    <li>Your name or email if you choose not to sign in</li>
   </ul>
 
   <h2>3. How We Use Your Information</h2>
   <ul>
-    <li>To analyze your pet photo and return a mood label and caption</li>
-    <li>To track and enforce your card balance (free + purchased)</li>
+    <li>To analyze your pet photo and return a mood result and caption</li>
+    <li>To track and manage your card balance (free and purchased)</li>
+    <li>To preserve your balance and history across devices when you are signed in</li>
     <li>To verify in-app purchases made through Google Play</li>
   </ul>
 
   <h2>4. Third-Party Services</h2>
   <p>PawPeek uses the following third-party services, each with their own privacy policies:</p>
   <ul>
-    <li><strong>Google Firebase</strong> (Anonymous Authentication, Cloud Functions, Firestore) — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></li>
+    <li><strong>Google Sign-In</strong> (optional account sign-in) — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
+    <li><strong>Google Firebase</strong> (authentication, cloud functions, database) — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></li>
     <li><strong>Google AI</strong> (photo analysis) — <a href="https://ai.google.dev/gemini-api/terms" target="_blank">ai.google.dev/gemini-api/terms</a></li>
     <li><strong>Google Play Billing</strong> (in-app purchases) — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
   </ul>
 
   <h2>5. Data Retention</h2>
   <p>
-    Your anonymous ID and card balance are retained for as long as you use the app. If you uninstall the app and reinstall it, a new anonymous ID is created and the previous balance cannot be recovered. Purchase records are retained for fraud prevention purposes.
+    Your account identifier and card balance are retained for as long as you use the app.
+  </p>
+  <p>
+    If you are signed in with Google, your balance and history are preserved even if you uninstall and reinstall the app, or switch devices.
+  </p>
+  <p>
+    If you use the app without signing in, your data is tied to your device. Uninstalling the app will result in loss of your balance and history, which cannot be recovered.
+  </p>
+  <p>
+    Purchase records are retained for fraud prevention purposes.
   </p>
 
-  <h2>6. Children's Privacy</h2>
+  <h2>6. Account Deletion</h2>
+  <p>
+    If you have signed in with Google, you can permanently delete your account and all associated data directly from within the app via Settings. This action is irreversible. If you use the app without signing in, uninstalling the app removes all locally stored data from your device.
+  </p>
+  <p>
+    You may also contact us at <strong>ethereansolutions@gmail.com</strong> to request deletion of any data associated with your account.
+  </p>
+
+  <h2>7. Children's Privacy</h2>
   <p>
     PawPeek is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has submitted information through our app, please contact us and we will delete it promptly.
   </p>
 
-  <h2>7. Data Security</h2>
+  <h2>8. Data Security</h2>
   <p>
-    All data transmitted between the app and our servers is encrypted using HTTPS. We use Google Firebase, which applies industry-standard security measures to protect stored data.
+    All data transmitted between the app and our servers is encrypted using HTTPS. We use industry-standard cloud infrastructure to protect stored data.
   </p>
 
-  <h2>8. Your Rights</h2>
-  <p>Since PawPeek does not collect personal information, most data rights (access, correction, deletion) are satisfied automatically. However, if you have any concerns, you can:</p>
+  <h2>9. Your Rights</h2>
+  <p>You have the right to:</p>
   <ul>
-    <li>Uninstall the app to stop all data collection</li>
-    <li>Contact us to request deletion of any stored data associated with your anonymous ID</li>
+    <li>Use PawPeek without providing any personal information by not signing in</li>
+    <li>Delete your account and all associated data from within the app at any time</li>
+    <li>Contact us to request access to or deletion of any data we hold about you</li>
+    <li>Uninstall the app at any time to stop all data collection</li>
   </ul>
 
-  <h2>9. Changes to This Policy</h2>
+  <h2>10. Changes to This Policy</h2>
   <p>
     We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. We recommend reviewing this page periodically.
   </p>
 
-  <h2>10. Contact Us</h2>
+  <h2>11. Contact Us</h2>
   <p>
     If you have any questions about this Privacy Policy, please contact us at:<br>
     <strong>ethereansolutions@gmail.com</strong>
