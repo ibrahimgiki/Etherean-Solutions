@@ -192,6 +192,7 @@ export class Raster {
     whole = Math.abs(whole);
     if (box[0] >= box[2] || box[1] >= box[3] || !whole) return { total: 0, covered: 0 };
 
+    const scale = this.dataset.scale ?? 1;
     let total = 0, valid = 0;
     const addWindow = (values, cov, x0, y0, w, h, valueWidth, valueX, valueY) => {
       for (let r = 0; r < h; r++) {
@@ -211,7 +212,7 @@ export class Raster {
       const w = box[2] - box[0], h = box[3] - box[1];
       const cov = coverage(cells.map(([x, y]) => [x - box[0], y - box[1]]), w, h);
       addWindow(this.values, cov, box[0], box[1], w, h, this.width, box[0], box[1]);
-      return { total, covered: Math.min(1, valid / whole) };
+      return { total: total * scale, covered: Math.min(1, valid / whole) };
     }
 
     // Large tiled raster: only tiles on the polygon's edge are downloaded.
@@ -244,7 +245,7 @@ export class Raster {
       }
     };
     await Promise.all(Array.from({ length: 6 }, work));
-    return { total, covered: Math.min(1, valid / whole) };
+    return { total: total * scale, covered: Math.min(1, valid / whole) };
   }
 }
 

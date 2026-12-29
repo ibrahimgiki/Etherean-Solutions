@@ -4,11 +4,13 @@
 //   group  "people" or "livestock": where the result is shown
 //   kind   "count"   cell values are totals and are added up
 //          "density" cell values are per km² and are multiplied by cell area
+//   scale  optional; cell values are multiplied by this (population is stored
+//          as tenths of a person to keep the file small)
 //   tiles  optional summary file for large tiled rasters. Create it with
 //          tools/make_tiles.py so big polygons don't download the whole file.
 export const DATASETS = [
-  { id: "people", group: "people", label: "People", kind: "count", decimals: 0,
-    file: "data/population.tif", tiles: "data/population.tiles.json" },
+  { id: "people", group: "people", label: "People", kind: "count", scale: 0.1, decimals: 0,
+    file: "data/population-2025.tif", tiles: "data/population-2025.tiles.json" },
   { id: "chicken", group: "livestock", label: "Chickens", kind: "density", decimals: 0, file: "data/chicken.tif" },
   { id: "goats", group: "livestock", label: "Goats", kind: "density", decimals: 0, file: "data/goats.tif" },
   { id: "cattle", group: "livestock", label: "Cattle", kind: "density", decimals: 0, file: "data/cattle.tif" },

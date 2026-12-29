@@ -1,6 +1,6 @@
-import { GOOGLE_MAPS_KEY } from "./config.js";
-import { DATASETS, COVERAGE_DATASET } from "./datasets.js";
-import { Raster, areaKm2, cleanRing, crossesItself } from "./engine.js";
+import { GOOGLE_MAPS_KEY } from "./config.js?v=2";
+import { DATASETS, COVERAGE_DATASET } from "./datasets.js?v=2";
+import { Raster, areaKm2, cleanRing, crossesItself } from "./engine.js?v=2";
 
 const MAX_POINTS = 500;
 const SMALL_LIVESTOCK_KM2 = 75;  // about one livestock cell
