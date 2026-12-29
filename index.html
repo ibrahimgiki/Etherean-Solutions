@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Etherean Solutions: maps and mobile apps</title>
+  <meta name="description" content="Etherean Solutions makes GeoTally, Location Master and PawPeek: a free map calculator for Pakistan and two mobile apps.">
+  <link rel="canonical" href="https://www.ethereansolutions.com/">
+  <link rel="icon" href="assets/geotally.svg" type="image/svg+xml">
+  <style>
+    @font-face { font-family: Archivo; src: url(assets/archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+    :root { --ink: #12302f; --soft: #4b6663; --green: #0e5a50; --deep: #0e3a38; --gold: #f0b73c; --line: #cfdcd9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 400 1.0625rem/1.55 Archivo, system-ui, sans-serif; color: var(--ink); background: #fff; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+    h1, h2, p { margin: 0; }
+    a { color: var(--green); text-underline-offset: .18em; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .hero { background: var(--deep) url(assets/population-punjab.webp) center / cover; color: #fff; }
+    .hero .shade { background: linear-gradient(90deg, rgb(14 58 56 / .97) 25%, rgb(14 58 56 / .62) 55%, rgb(14 58 56 / 0) 85%); }
+    .hero .wrap { min-height: min(680px, 86vh); padding-block: 1.5rem 3rem; display: flex; flex-direction: column; }
+    .name { font-size: 1.15rem; font-weight: 700; font-stretch: 112%; }
+    .pitch { margin-top: auto; max-width: 33rem; }
+    h1 { font-size: clamp(2.6rem, 6.5vw, 4.6rem); line-height: 1; font-weight: 750; font-stretch: 82%; text-wrap: balance; }
+    .pitch p { margin: 1.25rem 0 1.75rem; font-size: 1.2rem; }
+    .button { display: inline-block; padding: .95rem 1.3rem; border-radius: 4px; background: var(--gold); color: var(--ink); font-weight: 650; text-decoration: none; }
+    .button:hover { background: #ffd06a; }
+    .caption { margin-top: auto; padding-top: 2.5rem; font-size: .9rem; color: #dbe9e4; }
+
+    .app { display: grid; grid-template-columns: 1fr 1.6fr; gap: 1rem 3rem; padding: 3.5rem 0; border-bottom: 1px solid var(--line); }
+    .app h2 { font-size: 2.1rem; line-height: 1.1; font-weight: 700; font-stretch: 88%; }
+    .app p { max-width: 38rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin-top: 1rem; }
+    .app:last-child { border-bottom: 0; }
+    footer.wrap { border-top: 1px solid var(--line); padding-block: 2.5rem 3.5rem; color: var(--soft); }
+    @media (max-width: 700px) {
+      .app { grid-template-columns: 1fr; padding: 2.5rem 0; }
+      .hero .shade { background: rgb(14 58 56 / .8); }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shade"><div class="wrap">
+    <p class="name">Etherean Solutions</p>
+    <div class="pitch">
+      <h1>Draw an area. See who lives there.</h1>
+      <p>GeoTally estimates the people and livestock inside any area of Pakistan. It is free and needs no sign-up.</p>
+      <a class="button" href="geotally/">Open GeoTally</a>
+    </div>
+    <p class="caption">Background: population across central Punjab. Data: LandScan, Oak Ridge National Laboratory, CC BY 4.0.</p>
+  </div></div></header>
+
+  <main class="wrap">
+    <section class="app">
+      <h2>Location Master</h2>
+      <div>
+        <p>Save points, paths and areas on the map, or record them as you walk. Lengths and areas are worked out for you, in units that include marla and kanal. Export to KML, KMZ or JPG.</p>
+        <p class="links"><!-- Add the Google Play link here -->
+          <a href="location-master-description.html">See all features</a>
+          <a href="location-master-privacy-policy.html">Privacy policy</a></p>
+      </div>
+    </section>
+    <section class="app">
+      <h2>PawPeek</h2>
+      <div>
+        <p>Take a photo of your pet and PawPeek guesses its mood, then makes a captioned card you can save and share.</p>
+        <p class="links"><!-- Add the Google Play link here -->
+          <a href="pawpeek-privacy-policy.html">Privacy policy</a>
+          <a href="pawpeek-delete-account.html">Delete account</a>
+          <a href="pawpeek-delete-data.html">Delete data</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Questions or ideas? Write to <a href="mailto:ethereansolutions@gmail.com">ethereansolutions@gmail.com</a>.</footer>
+</body>
+</html>

@@ -1,0 +1,3 @@
+// Paste your Google Maps JavaScript API key between the quotes.
+// Restrict it in Google Cloud to https://www.ethereansolutions.com/*
+export const GOOGLE_MAPS_KEY = "";
