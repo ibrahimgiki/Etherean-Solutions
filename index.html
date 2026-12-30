@@ -35,6 +35,13 @@
     .research { border-top: 1px solid var(--line); border-bottom: 0; }
     .paper { font-size: 1.2rem; font-weight: 650; }
     .research p + p { margin-top: .5rem; }
+    .videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.75rem 1.5rem; }
+    .videos a { display: block; color: var(--ink); font-weight: 600; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
+    .videos a:hover { text-decoration: underline; }
+    .thumb { position: relative; display: block; margin-bottom: .6rem; }
+    .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; background: var(--line); }
+    .time { position: absolute; right: .4rem; bottom: .4rem; padding: .1rem .35rem; border-radius: 3px; background: rgb(14 58 56 / .9); color: #fff; font-size: .8rem; }
+    .all { margin-top: 1.75rem; }
     footer.wrap { border-top: 1px solid var(--line); padding-block: 2.5rem 3.5rem; color: var(--soft); }
     @media (max-width: 700px) {
       .app { grid-template-columns: 1fr; padding: 2.5rem 0; }
@@ -83,6 +90,18 @@
         <p class="paper"><a href="https://onlinelibrary.wiley.com/doi/10.1155/2020/4621196">Machine Learning Approach for Answer Detection in Discussion Forums: An Application of Big Data Analytics</a></p>
         <p>Atif Khan, Ibrahim Ibrahim, M. Irfan Uddin, Muhammad Zubair, Shafiq Ahmad, Muhammad Dzulqarnain Al Firdausi and Mazen Zaindin. Scientific Programming, 2020.</p>
         <p>A method for picking out the best answers in long forum threads, tested on Ubuntu and TripAdvisor discussions.</p>
+      </div>
+    </section>
+    <section class="app research">
+      <h2>Videos</h2>
+      <div>
+        <ul class="videos">
+          <li><a href="https://www.youtube.com/watch?v=sOc37XDJWr4"><span class="thumb"><img src="https://i.ytimg.com/vi/sOc37XDJWr4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:49</span></span>How to get location updates continuously in the background in android? |FusedLocationProviderClient</a></li>
+          <li><a href="https://www.youtube.com/watch?v=a6C63zWCYM0"><span class="thumb"><img src="https://i.ytimg.com/vi/a6C63zWCYM0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:57</span></span>Publish shape file with Geoserver | WMS/WFS requests to Geoserver in Leaflet | apply CQL filters</a></li>
+          <li><a href="https://www.youtube.com/watch?v=a1YXyP0mphY"><span class="thumb"><img src="https://i.ytimg.com/vi/a1YXyP0mphY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">18:54</span></span>Build a Population Calculator with LandScan Data, Python, Flask, Google Map, JavaScript, and PHP</a></li>
+          <li><a href="https://www.youtube.com/watch?v=L_6czgYC4oA"><span class="thumb"><img src="https://i.ytimg.com/vi/L_6czgYC4oA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:59</span></span>LLM explained | How are ChatGPT-like models built? | A high level overview | Urdu</a></li>
+        </ul>
+        <p class="all"><a href="videos.html">See all 46 videos</a></p>
       </div>
     </section>
   </div>
