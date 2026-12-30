@@ -35,6 +35,11 @@
     .research { border-top: 1px solid var(--line); border-bottom: 0; }
     .paper { font-size: 1.2rem; font-weight: 650; }
     .research p + p { margin-top: .5rem; }
+    .items { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.75rem; }
+    .items h3 { margin: 0 0 .25rem; font-size: 1.2rem; line-height: 1.35; font-weight: 650; }
+    .facts { margin: 1.75rem 0 0; display: grid; grid-template-columns: 8rem 1fr; gap: .9rem 1.5rem; max-width: 38rem; }
+    .facts dt { font-weight: 650; }
+    .facts dd { margin: 0; }
     .videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.75rem 1.5rem; }
     .videos a { display: block; color: var(--ink); font-weight: 600; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
     .videos a:hover { text-decoration: underline; }
@@ -45,6 +50,8 @@
     footer.wrap { border-top: 1px solid var(--line); padding-block: 2.5rem 3.5rem; color: var(--soft); }
     @media (max-width: 700px) {
       .app { grid-template-columns: 1fr; padding: 2.5rem 0; }
+      .facts { grid-template-columns: 1fr; gap: .15rem; }
+      .facts dd { margin-bottom: .9rem; }
       .hero .shade { background: rgb(14 58 56 / .8); }
     }
   </style>
@@ -85,6 +92,23 @@
   </main>
   <div class="wrap">
     <section class="app research">
+      <h2>Other work</h2>
+      <ul class="items">
+        <li>
+          <h3>GIS decision support system</h3>
+          <p>A web system for the Planning &amp; Development Department of Khyber Pakhtunkhwa. It brings map and other data from government departments together to help evaluate development schemes. I have worked on it since 2016, from collecting and checking data to building the web system.</p>
+        </li>
+        <li>
+          <h3><a href="https://play.google.com/store/apps/details?id=com.gishub.attendancemasterapp">Geo Attendance</a></h3>
+          <p>The department’s Android app for staff attendance and leave. It checks location and face before marking someone present.</p>
+        </li>
+        <li>
+          <h3><a href="https://play.google.com/store/apps/details?id=com.helpcars.provider">Guincho HelpCars – Socorrista</a></h3>
+          <p>An Android app that sends roadside calls to tow truck drivers in Brazil, with more than 10,000 downloads.</p>
+        </li>
+      </ul>
+    </section>
+    <section class="app research">
       <h2>Research</h2>
       <div>
         <p class="paper"><a href="https://onlinelibrary.wiley.com/doi/10.1155/2020/4621196">Machine Learning Approach for Answer Detection in Discussion Forums: An Application of Big Data Analytics</a></p>
@@ -102,6 +126,24 @@
           <li><a href="https://www.youtube.com/watch?v=L_6czgYC4oA"><span class="thumb"><img src="https://i.ytimg.com/vi/L_6czgYC4oA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:59</span></span>LLM explained | How are ChatGPT-like models built? | A high level overview | Urdu</a></li>
         </ul>
         <p class="all"><a href="videos.html">See all 46 videos</a></p>
+      </div>
+    </section>
+    <section class="app research">
+      <h2>About</h2>
+      <div>
+        <p>I’m Muhammad Ibrahim, a mobile app and GIS developer in Peshawar, Pakistan, with more than ten years in software. I build Android and Flutter apps, web maps and dashboards, and work with spatial data, machine learning and language models.</p>
+        <dl class="facts">
+          <dt>Work</dt>
+          <dd>Mobile App Developer, Planning &amp; Development Department, Khyber Pakhtunkhwa, since 2016. Before that, Android developer at Joltatech, Islamabad.</dd>
+          <dt>Education</dt>
+          <dd>MS Computer Science, Islamia College University Peshawar, with a thesis in natural language processing. BS Computer Software Engineering, GIK Institute.</dd>
+          <dt>Training</dt>
+          <dd>Advanced AI Bootcamp on Large Language Models (NUST), Web GIS Programming (SUPARCO), Estimating Economic Activity using Nightlights Data (LUMS).</dd>
+          <dt>Tools</dt>
+          <dd>Kotlin, Java, Flutter, Python, JavaScript, PHP, Flask, GeoPandas, Rasterio, GDAL, scikit-learn, TensorFlow.</dd>
+          <dt>Profiles</dt>
+          <dd><a href="https://www.linkedin.com/in/ibrahimgiki">LinkedIn</a>, <a href="https://www.youtube.com/@ibrahimgiki">YouTube</a>, <a href="https://developers.google.com/profile/u/ibrahimgiki">Google Developer</a></dd>
+        </dl>
       </div>
     </section>
   </div>
