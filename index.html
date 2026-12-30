@@ -32,6 +32,9 @@
     .app p { max-width: 38rem; }
     .play { margin-top: 1.25rem; }
     .app:last-child { border-bottom: 0; }
+    .research { border-top: 1px solid var(--line); border-bottom: 0; }
+    .paper { font-size: 1.2rem; font-weight: 650; }
+    .research p + p { margin-top: .5rem; }
     footer.wrap { border-top: 1px solid var(--line); padding-block: 2.5rem 3.5rem; color: var(--soft); }
     @media (max-width: 700px) {
       .app { grid-template-columns: 1fr; padding: 2.5rem 0; }
@@ -73,6 +76,16 @@
       </div>
     </section>
   </main>
+  <div class="wrap">
+    <section class="app research">
+      <h2>Research</h2>
+      <div>
+        <p class="paper"><a href="https://onlinelibrary.wiley.com/doi/10.1155/2020/4621196">Machine Learning Approach for Answer Detection in Discussion Forums: An Application of Big Data Analytics</a></p>
+        <p>Atif Khan, Ibrahim Ibrahim, M. Irfan Uddin, Muhammad Zubair, Shafiq Ahmad, Muhammad Dzulqarnain Al Firdausi and Mazen Zaindin. Scientific Programming, 2020.</p>
+        <p>A method for picking out the best answers in long forum threads, tested on Ubuntu and TripAdvisor discussions.</p>
+      </div>
+    </section>
+  </div>
   <footer class="wrap">Questions or ideas? Write to <a href="mailto:ethereansolutions@gmail.com">ethereansolutions@gmail.com</a>.</footer>
 </body>
 </html>
