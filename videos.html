@@ -17,16 +17,16 @@
     a { color: var(--green); text-underline-offset: .18em; }
     :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
     .top { background: var(--deep); color: #fff; }
-    .top .wrap { padding-block: 1.5rem 3rem; }
+    .top .wrap { padding-block: 1.25rem 1.75rem; }
     .top a { color: #fff; }
     .name { font-size: 1.15rem; font-weight: 700; font-stretch: 112%; }
     .name a { text-decoration: none; }
-    h1 { margin-top: 3rem; font-size: clamp(2.6rem, 6.5vw, 4.6rem); line-height: 1; font-weight: 750; font-stretch: 82%; }
-    .intro { margin-top: 1.25rem; max-width: 38rem; font-size: 1.2rem; }
-    section { padding: 3rem 0; border-bottom: 1px solid var(--line); }
+    h1 { margin-top: 1rem; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.05; font-weight: 750; font-stretch: 82%; }
+    .intro { margin-top: .5rem; max-width: 46rem; }
+    section { padding: 1.75rem 0; border-bottom: 1px solid var(--line); }
     section:last-child { border-bottom: 0; }
-    h2 { margin-bottom: 1.5rem; font-size: 2.1rem; line-height: 1.1; font-weight: 700; font-stretch: 88%; }
-    .videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.75rem 1.5rem; }
+    h2 { margin-bottom: .9rem; font-size: 1.6rem; line-height: 1.15; font-weight: 700; font-stretch: 88%; }
+    .videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 1.25rem; font-size: 1rem; }
     .videos a { display: block; color: var(--ink); font-weight: 600; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
     .videos a:hover { text-decoration: underline; }
     .thumb { position: relative; display: block; margin-bottom: .6rem; }
@@ -34,99 +34,99 @@
     .time { position: absolute; right: .4rem; bottom: .4rem; padding: .1rem .35rem; border-radius: 3px; background: rgb(14 58 56 / .9); color: #fff; font-size: .8rem; }
     .shorts { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
     .shorts img { aspect-ratio: 9 / 16; }
-    footer.wrap { border-top: 1px solid var(--line); padding-block: 2.5rem 3.5rem; color: var(--soft); }
+    footer.wrap { border-top: 1px solid var(--line); padding-block: 1.25rem 1.75rem; color: var(--soft); }
     @media (max-width: 700px) {
-      .videos { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: 1.5rem 1rem; font-size: .95rem; }
+      .videos { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: 1rem; font-size: .95rem; }
     }
   </style>
 </head>
 <body>
   <header class="top"><div class="wrap">
-    <p class="name"><a href="/">Etherean Solutions</a></p>
+    <p class="name"><a href="/" target="_blank" rel="noopener">Etherean Solutions</a></p>
     <h1>Videos</h1>
-    <p class="intro">Tutorials on maps and GIS, Android development, and AI. They open on YouTube, where you can also <a href="https://www.youtube.com/@ibrahimgiki">visit the channel</a>.</p>
+    <p class="intro">Tutorials on maps and GIS, Android development, and AI. They open on YouTube, where you can also <a href="https://www.youtube.com/@ibrahimgiki" target="_blank" rel="noopener">visit the channel</a>.</p>
   </div></header>
 
   <main class="wrap">
     <section>
       <h2>Maps and location</h2>
       <ul class="videos">
-        <li><a href="https://www.youtube.com/watch?v=a1YXyP0mphY"><span class="thumb"><img src="https://i.ytimg.com/vi/a1YXyP0mphY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">18:54</span></span>Build a Population Calculator with LandScan Data, Python, Flask, Google Map, JavaScript, and PHP</a></li>
-        <li><a href="https://www.youtube.com/watch?v=a6C63zWCYM0"><span class="thumb"><img src="https://i.ytimg.com/vi/a6C63zWCYM0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:57</span></span>Publish shape file with Geoserver | WMS/WFS requests to Geoserver in Leaflet | apply CQL filters</a></li>
-        <li><a href="https://www.youtube.com/watch?v=nNrbrWNmQHE"><span class="thumb"><img src="https://i.ytimg.com/vi/nNrbrWNmQHE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">18:29</span></span>Getting location updates in the background in android | Location permissions explained | Part 2</a></li>
-        <li><a href="https://www.youtube.com/watch?v=sOc37XDJWr4"><span class="thumb"><img src="https://i.ytimg.com/vi/sOc37XDJWr4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:49</span></span>How to get location updates continuously in the background in android? |FusedLocationProviderClient</a></li>
-        <li><a href="https://www.youtube.com/watch?v=lJL4xLbUlIQ"><span class="thumb"><img src="https://i.ytimg.com/vi/lJL4xLbUlIQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">4:30</span></span>GPS popup - Turn on GPS/location without going to the settings in Android | Kotlin</a></li>
-        <li><a href="https://www.youtube.com/watch?v=usFTwLRSFlY"><span class="thumb"><img src="https://i.ytimg.com/vi/usFTwLRSFlY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">8:57</span></span>Change google map type | show popup | Enable current location btn in GoogleMap in Android | Kotlin</a></li>
-        <li><a href="https://www.youtube.com/watch?v=48FtQmDsw84"><span class="thumb"><img src="https://i.ytimg.com/vi/48FtQmDsw84/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">10:06</span></span>Add/register onClick listener for Polyline &amp; show popup window in android</a></li>
+        <li><a href="https://www.youtube.com/watch?v=a1YXyP0mphY" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/a1YXyP0mphY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">18:54</span></span>Build a Population Calculator with LandScan Data, Python, Flask, Google Map, JavaScript, and PHP</a></li>
+        <li><a href="https://www.youtube.com/watch?v=a6C63zWCYM0" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/a6C63zWCYM0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:57</span></span>Publish shape file with Geoserver | WMS/WFS requests to Geoserver in Leaflet | apply CQL filters</a></li>
+        <li><a href="https://www.youtube.com/watch?v=nNrbrWNmQHE" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/nNrbrWNmQHE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">18:29</span></span>Getting location updates in the background in android | Location permissions explained | Part 2</a></li>
+        <li><a href="https://www.youtube.com/watch?v=sOc37XDJWr4" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/sOc37XDJWr4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:49</span></span>How to get location updates continuously in the background in android? |FusedLocationProviderClient</a></li>
+        <li><a href="https://www.youtube.com/watch?v=lJL4xLbUlIQ" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/lJL4xLbUlIQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">4:30</span></span>GPS popup - Turn on GPS/location without going to the settings in Android | Kotlin</a></li>
+        <li><a href="https://www.youtube.com/watch?v=usFTwLRSFlY" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/usFTwLRSFlY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">8:57</span></span>Change google map type | show popup | Enable current location btn in GoogleMap in Android | Kotlin</a></li>
+        <li><a href="https://www.youtube.com/watch?v=48FtQmDsw84" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/48FtQmDsw84/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">10:06</span></span>Add/register onClick listener for Polyline &amp; show popup window in android</a></li>
       </ul>
     </section>
     <section>
       <h2>AI and machine learning</h2>
       <ul class="videos">
-        <li><a href="https://www.youtube.com/watch?v=wwCcQPOSt64"><span class="thumb"><img src="https://i.ytimg.com/vi/wwCcQPOSt64/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">16:34</span></span>Lec 01: LLM Explained | How ChatGPT-like models are built? | A high level overview | Pashto</a></li>
-        <li><a href="https://www.youtube.com/watch?v=DerH6aqLKaM"><span class="thumb"><img src="https://i.ytimg.com/vi/DerH6aqLKaM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">23:52</span></span>Lec 02: Difference b/w Data &amp; Information. How nature generates Data? How Data exists in nature?</a></li>
-        <li><a href="https://www.youtube.com/watch?v=603VhRfFIbA"><span class="thumb"><img src="https://i.ytimg.com/vi/603VhRfFIbA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">58:00</span></span>Lec 03: Machine Learning From Scratch | The Math Behind Intelligence</a></li>
-        <li><a href="https://www.youtube.com/watch?v=L_6czgYC4oA"><span class="thumb"><img src="https://i.ytimg.com/vi/L_6czgYC4oA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:59</span></span>LLM explained | How are ChatGPT-like models built? | A high level overview | Urdu</a></li>
-        <li><a href="https://www.youtube.com/watch?v=3ziCAXqHXuo"><span class="thumb"><img src="https://i.ytimg.com/vi/3ziCAXqHXuo/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">22:34</span></span>Difference b/w Data &amp; Information. How nature generates Data? How Data exists in nature?</a></li>
-        <li><a href="https://www.youtube.com/watch?v=LRKVPDqPBFM"><span class="thumb"><img src="https://i.ytimg.com/vi/LRKVPDqPBFM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">13:15</span></span>What Does "ChatGPT" Literally Mean? | Chat, Generative, Pre-trained, Transformer Explained Simply</a></li>
-        <li><a href="https://www.youtube.com/watch?v=y1QI8eLfBr8"><span class="thumb"><img src="https://i.ytimg.com/vi/y1QI8eLfBr8/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:15</span></span>Story of AI | کی کہانی AI - From Turing to ChatGPT</a></li>
-        <li><a href="https://www.youtube.com/watch?v=r_JlrYf9F2M"><span class="thumb"><img src="https://i.ytimg.com/vi/r_JlrYf9F2M/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">6:13</span></span>What is Artificial Intelligence ?</a></li>
-        <li><a href="https://www.youtube.com/watch?v=lYRuGkyFS84"><span class="thumb"><img src="https://i.ytimg.com/vi/lYRuGkyFS84/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">15:11</span></span>What is Bag of Word (BoW) and Term Frequency Inverse Document Frequency (TF-IDF) in text mining?</a></li>
-        <li><a href="https://www.youtube.com/watch?v=4FvniaUJwWo"><span class="thumb"><img src="https://i.ytimg.com/vi/4FvniaUJwWo/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">10:24</span></span>BoW &amp; TF-IDF implementation in Python using CountVectorizer and TfidfVectorizer</a></li>
+        <li><a href="https://www.youtube.com/watch?v=wwCcQPOSt64" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/wwCcQPOSt64/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">16:34</span></span>Lec 01: LLM Explained | How ChatGPT-like models are built? | A high level overview | Pashto</a></li>
+        <li><a href="https://www.youtube.com/watch?v=DerH6aqLKaM" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/DerH6aqLKaM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">23:52</span></span>Lec 02: Difference b/w Data &amp; Information. How nature generates Data? How Data exists in nature?</a></li>
+        <li><a href="https://www.youtube.com/watch?v=603VhRfFIbA" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/603VhRfFIbA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">58:00</span></span>Lec 03: Machine Learning From Scratch | The Math Behind Intelligence</a></li>
+        <li><a href="https://www.youtube.com/watch?v=L_6czgYC4oA" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/L_6czgYC4oA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:59</span></span>LLM explained | How are ChatGPT-like models built? | A high level overview | Urdu</a></li>
+        <li><a href="https://www.youtube.com/watch?v=3ziCAXqHXuo" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/3ziCAXqHXuo/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">22:34</span></span>Difference b/w Data &amp; Information. How nature generates Data? How Data exists in nature?</a></li>
+        <li><a href="https://www.youtube.com/watch?v=LRKVPDqPBFM" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/LRKVPDqPBFM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">13:15</span></span>What Does "ChatGPT" Literally Mean? | Chat, Generative, Pre-trained, Transformer Explained Simply</a></li>
+        <li><a href="https://www.youtube.com/watch?v=y1QI8eLfBr8" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/y1QI8eLfBr8/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:15</span></span>Story of AI | کی کہانی AI - From Turing to ChatGPT</a></li>
+        <li><a href="https://www.youtube.com/watch?v=r_JlrYf9F2M" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/r_JlrYf9F2M/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">6:13</span></span>What is Artificial Intelligence ?</a></li>
+        <li><a href="https://www.youtube.com/watch?v=lYRuGkyFS84" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/lYRuGkyFS84/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">15:11</span></span>What is Bag of Word (BoW) and Term Frequency Inverse Document Frequency (TF-IDF) in text mining?</a></li>
+        <li><a href="https://www.youtube.com/watch?v=4FvniaUJwWo" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/4FvniaUJwWo/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">10:24</span></span>BoW &amp; TF-IDF implementation in Python using CountVectorizer and TfidfVectorizer</a></li>
       </ul>
     </section>
     <section>
       <h2>Android: data, login and payments</h2>
       <ul class="videos">
-        <li><a href="https://www.youtube.com/watch?v=cs63K_AN8Tw"><span class="thumb"><img src="https://i.ytimg.com/vi/cs63K_AN8Tw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">15:33</span></span>Implementing inApp purchase/billing in android using Google Play Billing Lib (Latest version: 6)</a></li>
-        <li><a href="https://www.youtube.com/watch?v=FKUTuQQvYls"><span class="thumb"><img src="https://i.ytimg.com/vi/FKUTuQQvYls/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">16:57</span></span>User authentication via firebase OTP code in android</a></li>
-        <li><a href="https://www.youtube.com/watch?v=5wtkdsyTONk"><span class="thumb"><img src="https://i.ytimg.com/vi/5wtkdsyTONk/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:50</span></span>Stop disabled/deleted user (in firebase database) from login</a></li>
-        <li><a href="https://www.youtube.com/watch?v=Np0ki5BD4Qs"><span class="thumb"><img src="https://i.ytimg.com/vi/Np0ki5BD4Qs/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:30</span></span>Simple login app in android using wamp server and MySQL databases | Retrofit</a></li>
-        <li><a href="https://www.youtube.com/watch?v=6Wqrxm6d2po"><span class="thumb"><img src="https://i.ytimg.com/vi/6Wqrxm6d2po/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">9:03</span></span>User registration in android using wamp server and MySQL databases</a></li>
-        <li><a href="https://www.youtube.com/watch?v=pWGg6x5xrO4"><span class="thumb"><img src="https://i.ytimg.com/vi/pWGg6x5xrO4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:49</span></span>Retrieve JSON data along with image from server using Retrofit library || CRUD operation in android</a></li>
-        <li><a href="https://www.youtube.com/watch?v=1CBSM7KOoWw"><span class="thumb"><img src="https://i.ytimg.com/vi/1CBSM7KOoWw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">4:52</span></span>How to take picture from camera and show in image view in android/kotlin ?</a></li>
-        <li><a href="https://www.youtube.com/watch?v=ynaSmNGx2Lw"><span class="thumb"><img src="https://i.ytimg.com/vi/ynaSmNGx2Lw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">4:02</span></span>View SQLite database in android studio</a></li>
+        <li><a href="https://www.youtube.com/watch?v=cs63K_AN8Tw" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/cs63K_AN8Tw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">15:33</span></span>Implementing inApp purchase/billing in android using Google Play Billing Lib (Latest version: 6)</a></li>
+        <li><a href="https://www.youtube.com/watch?v=FKUTuQQvYls" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/FKUTuQQvYls/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">16:57</span></span>User authentication via firebase OTP code in android</a></li>
+        <li><a href="https://www.youtube.com/watch?v=5wtkdsyTONk" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/5wtkdsyTONk/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:50</span></span>Stop disabled/deleted user (in firebase database) from login</a></li>
+        <li><a href="https://www.youtube.com/watch?v=Np0ki5BD4Qs" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/Np0ki5BD4Qs/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:30</span></span>Simple login app in android using wamp server and MySQL databases | Retrofit</a></li>
+        <li><a href="https://www.youtube.com/watch?v=6Wqrxm6d2po" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/6Wqrxm6d2po/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">9:03</span></span>User registration in android using wamp server and MySQL databases</a></li>
+        <li><a href="https://www.youtube.com/watch?v=pWGg6x5xrO4" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/pWGg6x5xrO4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:49</span></span>Retrieve JSON data along with image from server using Retrofit library || CRUD operation in android</a></li>
+        <li><a href="https://www.youtube.com/watch?v=1CBSM7KOoWw" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/1CBSM7KOoWw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">4:52</span></span>How to take picture from camera and show in image view in android/kotlin ?</a></li>
+        <li><a href="https://www.youtube.com/watch?v=ynaSmNGx2Lw" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/ynaSmNGx2Lw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">4:02</span></span>View SQLite database in android studio</a></li>
       </ul>
     </section>
     <section>
       <h2>Android: screens and layouts</h2>
       <ul class="videos">
-        <li><a href="https://www.youtube.com/watch?v=-3PhIjtxUVU"><span class="thumb"><img src="https://i.ytimg.com/vi/-3PhIjtxUVU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">15:04</span></span>ConstraintLayout explained in detail | android</a></li>
-        <li><a href="https://www.youtube.com/watch?v=YM3gn5LhTFQ"><span class="thumb"><img src="https://i.ytimg.com/vi/YM3gn5LhTFQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">7:55</span></span>Splash screen using Android 12 new API | Android studio | Kotlin</a></li>
-        <li><a href="https://www.youtube.com/watch?v=nEzyAZrkSCM"><span class="thumb"><img src="https://i.ytimg.com/vi/nEzyAZrkSCM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">0:25</span></span>Splash screen using Android 12 new API | Android studio | Kotlin #shorts</a></li>
-        <li><a href="https://www.youtube.com/watch?v=E26k1v15oqA"><span class="thumb"><img src="https://i.ytimg.com/vi/E26k1v15oqA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">3:09</span></span>TextInputEditText - Material Design | Regex for phone number validation | Android | Kotlin</a></li>
-        <li><a href="https://www.youtube.com/watch?v=bcma1uzD0oY"><span class="thumb"><img src="https://i.ytimg.com/vi/bcma1uzD0oY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">5:35</span></span>how to divide a linear layout percentage wise in android xml ? [Android Views/Layouts Properties]</a></li>
-        <li><a href="https://www.youtube.com/watch?v=37aG5nHCFag"><span class="thumb"><img src="https://i.ytimg.com/vi/37aG5nHCFag/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">4:16</span></span>Difference between gravity &amp; layout_gravity in android XML - [Android Views/Layouts Properties]</a></li>
+        <li><a href="https://www.youtube.com/watch?v=-3PhIjtxUVU" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/-3PhIjtxUVU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">15:04</span></span>ConstraintLayout explained in detail | android</a></li>
+        <li><a href="https://www.youtube.com/watch?v=YM3gn5LhTFQ" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/YM3gn5LhTFQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">7:55</span></span>Splash screen using Android 12 new API | Android studio | Kotlin</a></li>
+        <li><a href="https://www.youtube.com/watch?v=nEzyAZrkSCM" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/nEzyAZrkSCM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">0:25</span></span>Splash screen using Android 12 new API | Android studio | Kotlin #shorts</a></li>
+        <li><a href="https://www.youtube.com/watch?v=E26k1v15oqA" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/E26k1v15oqA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">3:09</span></span>TextInputEditText - Material Design | Regex for phone number validation | Android | Kotlin</a></li>
+        <li><a href="https://www.youtube.com/watch?v=bcma1uzD0oY" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/bcma1uzD0oY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">5:35</span></span>how to divide a linear layout percentage wise in android xml ? [Android Views/Layouts Properties]</a></li>
+        <li><a href="https://www.youtube.com/watch?v=37aG5nHCFag" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/37aG5nHCFag/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">4:16</span></span>Difference between gravity &amp; layout_gravity in android XML - [Android Views/Layouts Properties]</a></li>
       </ul>
     </section>
     <section>
       <h2>Android: Kotlin coroutines and lifecycle</h2>
       <ul class="videos">
-        <li><a href="https://www.youtube.com/watch?v=0omgWnc2XrQ"><span class="thumb"><img src="https://i.ytimg.com/vi/0omgWnc2XrQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">6:18</span></span>Why we need coroutines? | Main-safe functions | Asynchronous programming in Kotlin | Android</a></li>
-        <li><a href="https://www.youtube.com/watch?v=NlhTzrdCJPA"><span class="thumb"><img src="https://i.ytimg.com/vi/NlhTzrdCJPA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">10:07</span></span>Coroutine Jobs | Jobs parent-child hierarchies | Job lifecycle states &amp; Booleans in Android | Kotlin</a></li>
-        <li><a href="https://www.youtube.com/watch?v=xPcX1rsdRdI"><span class="thumb"><img src="https://i.ytimg.com/vi/xPcX1rsdRdI/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:47</span></span>Cancelling a coroutine &amp; making it Cooperative in Kotlin/Android</a></li>
-        <li><a href="https://www.youtube.com/watch?v=2xz7Q6BE8UU"><span class="thumb"><img src="https://i.ytimg.com/vi/2xz7Q6BE8UU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">5:58</span></span>Activity lifecycle explained in android</a></li>
+        <li><a href="https://www.youtube.com/watch?v=0omgWnc2XrQ" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/0omgWnc2XrQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">6:18</span></span>Why we need coroutines? | Main-safe functions | Asynchronous programming in Kotlin | Android</a></li>
+        <li><a href="https://www.youtube.com/watch?v=NlhTzrdCJPA" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/NlhTzrdCJPA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">10:07</span></span>Coroutine Jobs | Jobs parent-child hierarchies | Job lifecycle states &amp; Booleans in Android | Kotlin</a></li>
+        <li><a href="https://www.youtube.com/watch?v=xPcX1rsdRdI" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/xPcX1rsdRdI/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:47</span></span>Cancelling a coroutine &amp; making it Cooperative in Kotlin/Android</a></li>
+        <li><a href="https://www.youtube.com/watch?v=2xz7Q6BE8UU" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/2xz7Q6BE8UU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">5:58</span></span>Activity lifecycle explained in android</a></li>
       </ul>
     </section>
     <section>
       <h2>Other tutorials</h2>
       <ul class="videos">
-        <li><a href="https://www.youtube.com/watch?v=-dfcSUa_C-g"><span class="thumb"><img src="https://i.ytimg.com/vi/-dfcSUa_C-g/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">6:36</span></span>How to upload an android studio project to GitHub</a></li>
-        <li><a href="https://www.youtube.com/watch?v=EWz1AC5X0QQ"><span class="thumb"><img src="https://i.ytimg.com/vi/EWz1AC5X0QQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:00</span></span>how to save and retrieve an image in ADF using blob data type</a></li>
-        <li><a href="https://www.youtube.com/watch?v=zqKtJqdLAgY"><span class="thumb"><img src="https://i.ytimg.com/vi/zqKtJqdLAgY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">1:59</span></span>how to logout/sign-out from WhatsApp ?</a></li>
+        <li><a href="https://www.youtube.com/watch?v=-dfcSUa_C-g" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/-dfcSUa_C-g/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">6:36</span></span>How to upload an android studio project to GitHub</a></li>
+        <li><a href="https://www.youtube.com/watch?v=EWz1AC5X0QQ" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/EWz1AC5X0QQ/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:00</span></span>how to save and retrieve an image in ADF using blob data type</a></li>
+        <li><a href="https://www.youtube.com/watch?v=zqKtJqdLAgY" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/zqKtJqdLAgY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">1:59</span></span>how to logout/sign-out from WhatsApp ?</a></li>
       </ul>
     </section>
     <section>
       <h2>Shorts</h2>
       <ul class="videos shorts">
-        <li><a href="https://www.youtube.com/shorts/nNaq4hLzBaQ"><span class="thumb"><img src="https://i.ytimg.com/vi/nNaq4hLzBaQ/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>Build a Population Calculator with LandScan Data, Python, Flask, Google Map, JavaScript, and PHP</a></li>
-        <li><a href="https://www.youtube.com/shorts/NnNkfNRMAlQ"><span class="thumb"><img src="https://i.ytimg.com/vi/NnNkfNRMAlQ/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>Machine Learning From Scratch | The Math Behind Intelligence</a></li>
-        <li><a href="https://www.youtube.com/shorts/wKUJM77KOvo"><span class="thumb"><img src="https://i.ytimg.com/vi/wKUJM77KOvo/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>Story of AI | کی کہانی AI - From Turing to ChatGPT</a></li>
-        <li><a href="https://www.youtube.com/shorts/ms4QdNjKPIk"><span class="thumb"><img src="https://i.ytimg.com/vi/ms4QdNjKPIk/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>What Does "ChatGPT" Literally Mean? | Chat, Generative, Pre-trained, Transformer Explained Simply</a></li>
-        <li><a href="https://www.youtube.com/shorts/78ROWwl0x2Q"><span class="thumb"><img src="https://i.ytimg.com/vi/78ROWwl0x2Q/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>What is machine learning ?</a></li>
-        <li><a href="https://www.youtube.com/shorts/kG54qu_Jbbo"><span class="thumb"><img src="https://i.ytimg.com/vi/kG54qu_Jbbo/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>Difference b/w Data &amp; Information. How nature generates Data? How Data exists in nature? Pashto</a></li>
-        <li><a href="https://www.youtube.com/shorts/iMMHD-qry3U"><span class="thumb"><img src="https://i.ytimg.com/vi/iMMHD-qry3U/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>LLM Explained | How are ChatGPT-like models built? #shorts</a></li>
-        <li><a href="https://www.youtube.com/shorts/zNWLfQGFIIA"><span class="thumb"><img src="https://i.ytimg.com/vi/zNWLfQGFIIA/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>LLM Explained | How ChatGPT-Like Models Are Built ? #shorts</a></li>
+        <li><a href="https://www.youtube.com/shorts/nNaq4hLzBaQ" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/nNaq4hLzBaQ/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>Build a Population Calculator with LandScan Data, Python, Flask, Google Map, JavaScript, and PHP</a></li>
+        <li><a href="https://www.youtube.com/shorts/NnNkfNRMAlQ" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/NnNkfNRMAlQ/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>Machine Learning From Scratch | The Math Behind Intelligence</a></li>
+        <li><a href="https://www.youtube.com/shorts/wKUJM77KOvo" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/wKUJM77KOvo/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>Story of AI | کی کہانی AI - From Turing to ChatGPT</a></li>
+        <li><a href="https://www.youtube.com/shorts/ms4QdNjKPIk" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/ms4QdNjKPIk/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>What Does "ChatGPT" Literally Mean? | Chat, Generative, Pre-trained, Transformer Explained Simply</a></li>
+        <li><a href="https://www.youtube.com/shorts/78ROWwl0x2Q" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/78ROWwl0x2Q/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>What is machine learning ?</a></li>
+        <li><a href="https://www.youtube.com/shorts/kG54qu_Jbbo" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/kG54qu_Jbbo/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>Difference b/w Data &amp; Information. How nature generates Data? How Data exists in nature? Pashto</a></li>
+        <li><a href="https://www.youtube.com/shorts/iMMHD-qry3U" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/iMMHD-qry3U/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>LLM Explained | How are ChatGPT-like models built? #shorts</a></li>
+        <li><a href="https://www.youtube.com/shorts/zNWLfQGFIIA" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/zNWLfQGFIIA/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy"></span>LLM Explained | How ChatGPT-Like Models Are Built ? #shorts</a></li>
       </ul>
     </section>
   </main>

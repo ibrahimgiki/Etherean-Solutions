@@ -18,38 +18,39 @@
     :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
     .hero { background: var(--deep) url(assets/population-punjab.webp) center / cover; color: #fff; }
     .hero .shade { background: linear-gradient(90deg, rgb(14 58 56 / .97) 25%, rgb(14 58 56 / .62) 55%, rgb(14 58 56 / 0) 85%); }
-    .hero .wrap { min-height: min(680px, 86vh); padding-block: 1.5rem 3rem; display: flex; flex-direction: column; }
+    .hero .wrap { padding-block: 1.25rem 1.75rem; }
     .name { font-size: 1.15rem; font-weight: 700; font-stretch: 112%; }
-    .pitch { margin-top: auto; max-width: 33rem; }
-    h1 { font-size: clamp(2.6rem, 6.5vw, 4.6rem); line-height: 1; font-weight: 750; font-stretch: 82%; text-wrap: balance; }
-    .pitch p { margin: 1.25rem 0 1.75rem; font-size: 1.2rem; }
-    .button { display: inline-block; padding: .95rem 1.3rem; border-radius: 4px; background: var(--gold); color: var(--ink); font-weight: 650; text-decoration: none; }
-    .button:hover { background: #ffd06a; }
-    .caption { margin-top: auto; padding-top: 2.5rem; font-size: .9rem; color: #dbe9e4; }
+    h1 { margin-top: 1rem; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.05; font-weight: 750; font-stretch: 82%; }
+    h2 { font-size: 1.6rem; line-height: 1.15; font-weight: 700; font-stretch: 88%; }
 
-    .app { display: grid; grid-template-columns: 1fr 1.6fr; gap: 1rem 3rem; padding: 3.5rem 0; border-bottom: 1px solid var(--line); }
-    .app h2 { font-size: 2.1rem; line-height: 1.1; font-weight: 700; font-stretch: 88%; }
-    .app p { max-width: 38rem; }
-    .play { margin-top: 1.25rem; }
-    .app:last-child { border-bottom: 0; }
-    .research { border-top: 1px solid var(--line); border-bottom: 0; }
-    .paper { font-size: 1.2rem; font-weight: 650; }
-    .research p + p { margin-top: .5rem; }
-    .facts { margin: 1.75rem 0 0; display: grid; grid-template-columns: 8rem 1fr; gap: .9rem 1.5rem; max-width: 38rem; }
+    .row { display: grid; grid-template-columns: 11rem 1fr; gap: .6rem 2rem; padding: 1.75rem 0; border-bottom: 1px solid var(--line); }
+    .row:last-child { border-bottom: 0; }
+    .row p { max-width: 46rem; }
+    .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; }
+    .app { display: flex; flex-direction: column; align-items: flex-start; }
+    .app h3 { margin: 0; font-size: 1.25rem; line-height: 1.25; font-weight: 700; }
+    .tagline { font-weight: 600; color: var(--green); }
+    .app .tagline + p { margin: .3rem 0 .75rem; }
+    .button { display: inline-block; margin-top: auto; padding: .5rem .9rem; border-radius: 4px; background: var(--gold); color: var(--ink); font-size: 1rem; font-weight: 650; text-decoration: none; }
+    .button:hover { background: #ffd06a; }
+    .paper { font-weight: 650; }
+    .paper ~ p { margin-top: .25rem; }
+    .facts { margin: .9rem 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: .7rem 2.5rem; font-size: 1rem; line-height: 1.45; }
     .facts dt { font-weight: 650; }
     .facts dd { margin: 0; }
-    .videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.75rem 1.5rem; }
+    .videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 1rem 1.25rem; font-size: 1rem; }
     .videos a { display: block; color: var(--ink); font-weight: 600; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
     .videos a:hover { text-decoration: underline; }
     .thumb { position: relative; display: block; margin-bottom: .6rem; }
     .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; background: var(--line); }
     .time { position: absolute; right: .4rem; bottom: .4rem; padding: .1rem .35rem; border-radius: 3px; background: rgb(14 58 56 / .9); color: #fff; font-size: .8rem; }
-    .all { margin-top: 1.75rem; }
-    footer.wrap { border-top: 1px solid var(--line); padding-block: 2.5rem 3.5rem; color: var(--soft); }
+    .all { margin-top: .9rem; }
+    footer.wrap { border-top: 1px solid var(--line); padding-block: 1.25rem 1.75rem; color: var(--soft); }
+    .credit { margin-top: .35rem; font-size: .875rem; }
     @media (max-width: 700px) {
-      .app { grid-template-columns: 1fr; padding: 2.5rem 0; }
-      .facts { grid-template-columns: 1fr; gap: .15rem; }
-      .facts dd { margin-bottom: .9rem; }
+      .row { grid-template-columns: 1fr; padding: 1.4rem 0; }
+      .apps, .facts { grid-template-columns: 1fr; }
+      .videos { grid-template-columns: 1fr 1fr; gap: 1rem; font-size: .95rem; }
       .hero .shade { background: rgb(14 58 56 / .8); }
     }
   </style>
@@ -57,82 +58,81 @@
 <body>
   <header class="hero"><div class="shade"><div class="wrap">
     <p class="name">Etherean Solutions</p>
-    <div class="pitch">
-      <h1>Draw an area. See who lives there.</h1>
-      <p>GeoTally estimates the people and livestock inside any area of Pakistan. It is free and needs no sign-up.</p>
-      <a class="button" href="geotally/">Open GeoTally</a>
-    </div>
-    <p class="caption">Background: population across central Punjab. Data: WorldPop 2025, University of Southampton, CC BY 4.0.</p>
+    <h1>Maps and mobile apps</h1>
   </div></div></header>
 
   <main class="wrap">
-    <section class="app">
-      <h2>Location Master</h2>
-      <div>
-        <p>Save points, paths and areas on the map, or record them as you walk. Lengths and areas are worked out for you, in units that include marla and kanal. Export to KML, KMZ or JPG.</p>
-        <p class="play"><a class="button" href="https://play.google.com/store/apps/details?id=etherean.solutions.locationmaster" aria-label="Get it on Google Play: Location Master">Get it on Google Play</a></p>
-      </div>
-    </section>
-    <section class="app">
-      <h2>PawPeek</h2>
-      <div>
-        <p>Take a photo of your pet and PawPeek guesses its mood, then makes a captioned card you can save and share.</p>
-        <p class="play"><a class="button" href="https://play.google.com/store/apps/details?id=etherean.solutions.pawpeek" aria-label="Get it on Google Play: PawPeek">Get it on Google Play</a></p>
-      </div>
-    </section>
-    <section class="app">
-      <h2>Compass plus</h2>
-      <div>
-        <p>A compass with true and magnetic north, Qibla direction and prayer times. It also has moon phases, a dhikr counter and a bubble level, and the main tools work offline.</p>
-        <p class="play"><a class="button" href="https://play.google.com/store/apps/details?id=busyfinger.tech.compassplus" aria-label="Get it on Google Play: Compass plus">Get it on Google Play</a></p>
-      </div>
-    </section>
-  </main>
-  <div class="wrap">
-    <section class="app research">
-      <h2>Other work</h2>
-      <div>
-        <p class="paper"><a href="https://play.google.com/store/apps/details?id=com.helpcars.provider">Guincho HelpCars – Socorrista</a></p>
-        <p>An Android app that sends roadside calls to tow truck drivers in Brazil, with more than 10,000 downloads.</p>
-      </div>
-    </section>
-    <section class="app research">
-      <h2>Research</h2>
-      <div>
-        <p class="paper"><a href="https://onlinelibrary.wiley.com/doi/10.1155/2020/4621196">Machine Learning Approach for Answer Detection in Discussion Forums: An Application of Big Data Analytics</a></p>
-        <p>Atif Khan, Ibrahim Ibrahim, M. Irfan Uddin, Muhammad Zubair, Shafiq Ahmad, Muhammad Dzulqarnain Al Firdausi and Mazen Zaindin. Scientific Programming, 2020.</p>
-        <p>A method for picking out the best answers in long forum threads, tested on Ubuntu and TripAdvisor discussions.</p>
-      </div>
-    </section>
-    <section class="app research">
-      <h2>Videos</h2>
-      <div>
-        <ul class="videos">
-          <li><a href="https://www.youtube.com/watch?v=sOc37XDJWr4"><span class="thumb"><img src="https://i.ytimg.com/vi/sOc37XDJWr4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:49</span></span>How to get location updates continuously in the background in android? |FusedLocationProviderClient</a></li>
-          <li><a href="https://www.youtube.com/watch?v=a6C63zWCYM0"><span class="thumb"><img src="https://i.ytimg.com/vi/a6C63zWCYM0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:57</span></span>Publish shape file with Geoserver | WMS/WFS requests to Geoserver in Leaflet | apply CQL filters</a></li>
-          <li><a href="https://www.youtube.com/watch?v=a1YXyP0mphY"><span class="thumb"><img src="https://i.ytimg.com/vi/a1YXyP0mphY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">18:54</span></span>Build a Population Calculator with LandScan Data, Python, Flask, Google Map, JavaScript, and PHP</a></li>
-          <li><a href="https://www.youtube.com/watch?v=L_6czgYC4oA"><span class="thumb"><img src="https://i.ytimg.com/vi/L_6czgYC4oA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:59</span></span>LLM explained | How are ChatGPT-like models built? | A high level overview | Urdu</a></li>
-        </ul>
-        <p class="all"><a href="videos.html">See all 46 videos</a></p>
-      </div>
-    </section>
-    <section class="app research">
+    <section class="row">
       <h2>About</h2>
       <div>
         <p>I’m Muhammad Ibrahim, a mobile app and GIS developer in Peshawar, Pakistan, with more than ten years in software. I build Android and Flutter apps, web maps and dashboards, and work with spatial data, machine learning and language models.</p>
         <dl class="facts">
-          <dt>Education</dt>
-          <dd>MS Computer Science, Islamia College University Peshawar, with a thesis in natural language processing. BS Computer Software Engineering, GIK Institute.</dd>
-          <dt>Training</dt>
-          <dd>Advanced AI Bootcamp on Large Language Models (NUST), Web GIS Programming (SUPARCO), Estimating Economic Activity using Nightlights Data (LUMS).</dd>
-          <dt>Tools</dt>
-          <dd>Kotlin, Java, Flutter, Python, JavaScript, PHP, Flask, GeoPandas, Rasterio, GDAL, scikit-learn, TensorFlow.</dd>
-          <dt>Profiles</dt>
-          <dd><a href="https://www.linkedin.com/in/ibrahimgiki">LinkedIn</a>, <a href="https://www.youtube.com/@ibrahimgiki">YouTube</a></dd>
+          <div><dt>Education</dt><dd>MS Computer Science, Islamia College University Peshawar, with a thesis in natural language processing. BS Computer Software Engineering, GIK Institute.</dd></div>
+          <div><dt>Training</dt><dd>Advanced AI Bootcamp on Large Language Models (NUST), Web GIS Programming (SUPARCO), Estimating Economic Activity using Nightlights Data (LUMS).</dd></div>
+          <div><dt>Tools</dt><dd>Kotlin, Java, Flutter, Python, JavaScript, PHP, Flask, GeoPandas, Rasterio, GDAL, scikit-learn, TensorFlow.</dd></div>
+          <div><dt>Profiles</dt><dd><a href="https://www.linkedin.com/in/ibrahimgiki" target="_blank" rel="noopener">LinkedIn</a>, <a href="https://www.youtube.com/@ibrahimgiki" target="_blank" rel="noopener">YouTube</a></dd></div>
         </dl>
       </div>
     </section>
-  </div>
-  <footer class="wrap">Questions or ideas? Write to <a href="mailto:ethereansolutions@gmail.com">ethereansolutions@gmail.com</a>.</footer>
+    <section class="row">
+      <h2>Apps and tools</h2>
+      <div class="apps">
+        <div class="app">
+          <h3>GeoTally</h3>
+          <p class="tagline">Draw an area. See who lives there.</p>
+          <p>Estimates the people and livestock inside any area of Pakistan. It is free and needs no sign-up.</p>
+          <a class="button" href="geotally/" target="_blank" rel="noopener">Open GeoTally</a>
+        </div>
+        <div class="app">
+          <h3>Location Master</h3>
+          <p class="tagline">Save and measure points, paths and areas</p>
+          <p>Draw on the map or record as you walk. Lengths and areas are worked out for you, in units that include marla and kanal. Export to KML, KMZ or JPG.</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=etherean.solutions.locationmaster" target="_blank" rel="noopener" aria-label="Get it on Google Play: Location Master">Get it on Google Play</a>
+        </div>
+        <div class="app">
+          <h3>PawPeek</h3>
+          <p class="tagline">Read your pet’s mood</p>
+          <p>Snap or upload a photo and PawPeek reads your pet’s expression and body language to reveal its mood. You get a fun card with a witty caption and a caring tip, ready to save and share.</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=etherean.solutions.pawpeek" target="_blank" rel="noopener" aria-label="Get it on Google Play: PawPeek">Get it on Google Play</a>
+        </div>
+        <div class="app">
+          <h3>Compass plus</h3>
+          <p class="tagline">Compass, Qibla direction and prayer times</p>
+          <p>Shows true and magnetic north. It also has moon phases, a dhikr counter and a bubble level, and the main tools work offline.</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=busyfinger.tech.compassplus" target="_blank" rel="noopener" aria-label="Get it on Google Play: Compass plus">Get it on Google Play</a>
+        </div>
+      </div>
+    </section>
+    <section class="row">
+      <h2>Other work</h2>
+      <div>
+        <p class="paper"><a href="https://play.google.com/store/apps/details?id=com.helpcars.provider" target="_blank" rel="noopener">Guincho HelpCars – Socorrista</a></p>
+        <p>An Android app that sends roadside calls to tow truck drivers in Brazil, with more than 10,000 downloads.</p>
+      </div>
+    </section>
+    <section class="row">
+      <h2>Research</h2>
+      <div>
+        <p class="paper"><a href="https://onlinelibrary.wiley.com/doi/10.1155/2020/4621196" target="_blank" rel="noopener">Machine Learning Approach for Answer Detection in Discussion Forums: An Application of Big Data Analytics</a></p>
+        <p>Atif Khan, Ibrahim Ibrahim, M. Irfan Uddin, Muhammad Zubair, Shafiq Ahmad, Muhammad Dzulqarnain Al Firdausi and Mazen Zaindin. Scientific Programming, 2020.</p>
+        <p>A method for picking out the best answers in long forum threads, tested on Ubuntu and TripAdvisor discussions.</p>
+      </div>
+    </section>
+    <section class="row">
+      <h2>Videos</h2>
+      <div>
+        <ul class="videos">
+          <li><a href="https://www.youtube.com/watch?v=sOc37XDJWr4" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/sOc37XDJWr4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:49</span></span>How to get location updates continuously in the background in android? |FusedLocationProviderClient</a></li>
+          <li><a href="https://www.youtube.com/watch?v=a6C63zWCYM0" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/a6C63zWCYM0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:57</span></span>Publish shape file with Geoserver | WMS/WFS requests to Geoserver in Leaflet | apply CQL filters</a></li>
+          <li><a href="https://www.youtube.com/watch?v=a1YXyP0mphY" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/a1YXyP0mphY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">18:54</span></span>Build a Population Calculator with LandScan Data, Python, Flask, Google Map, JavaScript, and PHP</a></li>
+          <li><a href="https://www.youtube.com/watch?v=L_6czgYC4oA" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/L_6czgYC4oA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:59</span></span>LLM explained | How are ChatGPT-like models built? | A high level overview | Urdu</a></li>
+        </ul>
+        <p class="all"><a href="videos.html" target="_blank" rel="noopener">See all 46 videos</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Questions or ideas? Write to <a href="mailto:ethereansolutions@gmail.com">ethereansolutions@gmail.com</a>.
+    <p class="credit">Header image: population across central Punjab. Data: WorldPop 2025, University of Southampton, CC BY 4.0.</p>
+  </footer>
 </body>
 </html>
