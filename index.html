@@ -3,16 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Etherean Solutions | Mobile, GIS &amp; Data-Driven Solutions</title>
+  <title>Etherean Solutions | Mobile Apps, GIS Web &amp; MIS Development</title>
   <meta name="description" content="Mobile apps, GIS web systems, MIS, spatial databases, data analytics and AI by Muhammad Ibrahim, maker of GeoTally, Location Master, PawPeek and Compass Plus.">
   <link rel="canonical" href="https://www.ethereansolutions.com/">
   <link rel="icon" href="assets/geotally.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
   <style>
     .hero { background: var(--deep) url(assets/population-punjab.webp) center / cover; }
-    .hero .shade { background: linear-gradient(90deg, rgb(14 58 56 / .97) 30%, rgb(14 58 56 / .78) 60%, rgb(14 58 56 / .35) 100%); }
-    .pitch { padding-block: 3rem 3.5rem; }
-    .pitch h1 { max-width: 44rem; }
+    .hero .shade { background: linear-gradient(90deg, rgb(14 58 56 / .97) 30%, rgb(14 58 56 / .85) 65%, rgb(14 58 56 / .35) 100%); }
+    .pitch { padding-block: 1rem 1.75rem; }
+    .pitch h1 { max-width: 52rem; font-size: clamp(1.1875rem, 2vw, 1.5rem); line-height: 1.35; font-weight: 600; letter-spacing: -.01em; }
+
+    #about { padding-block: 2.5rem; }
+    #about h2 { margin-bottom: 1.25rem; }
 
     .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 3.5rem; margin-top: 1.75rem; }
     .col { display: flex; flex-direction: column; gap: 1.75rem; }
@@ -27,54 +30,45 @@
     .profiles .links { margin-top: .5rem; }
     .profiles a { display: block; padding-block: .4rem; font-weight: 500; }
 
-    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
     .card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
-    .body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 1.5rem; }
-    .title { display: flex; align-items: center; gap: .85rem; margin-bottom: .85rem; }
-    .title img { width: 48px; height: 48px; border-radius: var(--radius); }
+    .body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 1.125rem; }
+    .title { display: flex; align-items: center; gap: .75rem; margin-bottom: .75rem; }
+    .title img { width: 44px; height: 44px; border-radius: var(--radius); }
     .platform { color: var(--soft); font-size: .8125rem; line-height: 1.5; }
-    .sum { font-weight: 500; }
-    .sum + p { margin-top: .5rem; color: var(--soft); font-size: .9375rem; }
-    .button { margin-top: auto; padding: .65rem 1.1rem; border-radius: 8px; background: var(--gold); color: var(--ink); font-size: .9375rem; font-weight: 600; text-decoration: none; }
+    .sum { font-size: .9375rem; line-height: 1.5; font-weight: 500; }
+    .sum + p { margin-top: .4rem; color: var(--soft); font-size: .875rem; line-height: 1.5; }
+    .button { margin-top: auto; padding: .55rem 1rem; border-radius: 8px; background: var(--gold); color: var(--ink); font-size: .9375rem; font-weight: 600; text-decoration: none; }
     .button:hover { background: #ffd06a; }
-    .gap { height: 1.25rem; }
-    .shots { display: flex; justify-content: center; gap: 1rem; height: 15rem; padding: 1.25rem 1.25rem 0; overflow: hidden; border-bottom: 1px solid var(--line); background: #e8efed; }
-    .shots img { width: 9rem; height: auto; align-self: flex-start; border: 1px solid var(--line); border-radius: var(--radius); }
-    .featured { grid-column: 1 / -1; display: grid; grid-template-columns: 3fr 2fr; }
-    .featured .map { width: 100%; height: 100%; min-height: 20rem; object-fit: cover; object-position: left; border-right: 1px solid var(--line); }
-    .featured .body { justify-content: center; padding: 2rem; }
-    .featured h3 { font-size: 1.625rem; }
-    .featured .sum { font-size: 1.125rem; }
-    .featured .button { margin-top: 0; }
+    .gap { height: 1rem; }
+    .shots { display: flex; justify-content: center; gap: .75rem; height: 10rem; padding: .875rem .875rem 0; overflow: hidden; border-bottom: 1px solid var(--line); background: #e8efed; }
+    .shots img { width: 6.5rem; height: auto; align-self: flex-start; border: 1px solid var(--line); border-radius: var(--radius); }
+    .map { width: 100%; height: 10rem; object-fit: cover; object-position: left top; border-bottom: 1px solid var(--line); }
 
-    .pair { display: grid; grid-template-columns: 2fr 3fr; gap: 1.5rem; }
+    .pair { display: grid; grid-template-columns: 2fr 3fr; gap: 1.25rem; }
     .pair section { display: flex; flex-direction: column; }
     .pair .card { flex: 1; }
-    .paper { margin-bottom: .6rem; }
+    .paper { margin-bottom: .4rem; font-size: 1.125rem; }
     .paper + p { color: var(--soft); font-size: .9375rem; }
     .paper ~ .journal { margin-top: .35rem; font-size: .9375rem; }
-    .paper ~ .about { margin-top: .75rem; }
+    .paper ~ .about { margin-top: .4rem; font-size: .9375rem; }
     #videos .videos { grid-template-columns: repeat(4, 1fr); }
-    .all { margin-top: 1.5rem; font-weight: 500; }
-    .all a { display: inline-block; padding-block: .4rem; }
+    .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1.5rem; }
+    .head a { padding-block: .4rem; font-weight: 500; }
 
     @media (max-width: 960px) {
       .cards { grid-template-columns: 1fr 1fr; }
-      .cards .card:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
-      .card:last-child .shots { height: auto; max-height: 19rem; border-bottom: 0; border-right: 1px solid var(--line); }
       #videos .videos { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 760px) {
       .hero { background-image: url(assets/population-punjab-small.webp); }
       .hero .shade { background: rgb(14 58 56 / .86); }
-      .pitch { padding-block: 2.25rem 3rem; }
-      .facts, .cards, .pair, .cards .featured, .cards .card:last-child { grid-template-columns: 1fr; }
-      .card .shots, .card:last-child .shots { height: 12rem; border-right: 0; border-bottom: 1px solid var(--line); }
+      .pitch { padding-block: .75rem 1.5rem; }
+      #about { padding-block: 2.25rem; }
+      .facts, .cards, .pair { grid-template-columns: 1fr; }
       .col { display: contents; }
       .skills { order: 1; }
       .profiles { order: 2; }
-      .featured .map { height: auto; min-height: 0; aspect-ratio: 16 / 10; border-right: 0; border-bottom: 1px solid var(--line); }
-      .featured .body { padding: 1.5rem; }
       .pair { gap: 0; }
       .pair section + section { padding-top: 0; }
     }
@@ -94,8 +88,7 @@
       </ul></nav>
     </div>
     <div class="pitch">
-      <h1>Building Mobile, GIS &amp; Data-Driven Solutions</h1>
-      <p class="lead">Mobile applications, GIS web systems, MIS solutions, spatial databases, data analytics, systems integration and artificial intelligence, with a focus on large language models.</p>
+      <h1>Mobile Apps, GIS Web &amp; MIS Development, Spatial Databases, Data Analysis, System integrations, and Artificial Intelligence specially Large Language Models.</h1>
     </div>
   </div></div></header>
 
@@ -148,8 +141,8 @@
     <section id="apps" class="tint"><div class="wrap">
       <h2>Apps and tools</h2>
       <div class="cards">
-        <article class="card featured">
-          <img class="map" src="assets/apps/geotally.webp" alt="GeoTally showing the people and livestock inside an area drawn on the map" width="1350" height="844" loading="lazy">
+        <article class="card">
+          <img class="map" src="assets/apps/geotally.webp" alt="GeoTally showing the people and livestock inside an area drawn on the map" width="800" height="500" loading="lazy">
           <div class="body">
             <div class="title"><img src="assets/geotally.svg" alt="GeoTally icon" width="48" height="48"><div><h3>GeoTally</h3><p class="platform">Web Application</p></div></div>
             <p class="sum">Draw an area. See who lives there.</p>
@@ -215,26 +208,15 @@
     </div>
 
     <section id="videos" class="tint"><div class="wrap">
-      <h2>Videos</h2>
+      <div class="head"><h2>Videos</h2><a href="videos.html" target="_blank" rel="noopener">See all 46 videos</a></div>
       <ul class="videos">
         <li><a href="https://www.youtube.com/watch?v=sOc37XDJWr4" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/sOc37XDJWr4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">11:49</span></span>How to get location updates continuously in the background in android? |FusedLocationProviderClient</a></li>
         <li><a href="https://www.youtube.com/watch?v=a6C63zWCYM0" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/a6C63zWCYM0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:57</span></span>Publish shape file with Geoserver | WMS/WFS requests to Geoserver in Leaflet | apply CQL filters</a></li>
         <li><a href="https://www.youtube.com/watch?v=a1YXyP0mphY" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/a1YXyP0mphY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">18:54</span></span>Build a Population Calculator with LandScan Data, Python, Flask, Google Map, JavaScript, and PHP</a></li>
         <li><a href="https://www.youtube.com/watch?v=L_6czgYC4oA" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/L_6czgYC4oA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="time">14:59</span></span>LLM explained | How are ChatGPT-like models built? | A high level overview | Urdu</a></li>
       </ul>
-      <p class="all"><a href="videos.html" target="_blank" rel="noopener">See all 46 videos</a></p>
     </div></section>
   </main>
-  <footer id="contact"><div class="wrap">
-    <div class="contact">
-      <p>Questions or ideas? Write to <a href="mailto:ethereansolutions@gmail.com">ethereansolutions@gmail.com</a></p>
-      <ul class="links">
-        <li><a href="https://www.linkedin.com/in/ibrahimgiki" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://developers.google.com/profile/u/ibrahimgiki" target="_blank" rel="noopener">Google Developer Profile</a></li>
-        <li><a href="https://www.youtube.com/@ibrahimgiki" target="_blank" rel="noopener">YouTube</a></li>
-      </ul>
-    </div>
-    <p class="credit">Header image: population across central Punjab. Data: WorldPop 2025, University of Southampton, CC BY 4.0.</p>
-  </div></footer>
+  <footer id="contact"><p class="wrap">Questions or ideas? Write to <a href="mailto:ethereansolutions@gmail.com">ethereansolutions@gmail.com</a></p></footer>
 </body>
 </html>
