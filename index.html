@@ -11,8 +11,8 @@
   <style>
     .hero { background: var(--deep) url(assets/population-punjab.webp) center / cover; }
     .hero .shade { background: linear-gradient(90deg, rgb(14 58 56 / .97) 30%, rgb(14 58 56 / .85) 65%, rgb(14 58 56 / .35) 100%); }
-    .pitch { padding-block: 1rem 1.75rem; }
-    .pitch h1 { max-width: 52rem; font-size: clamp(1.1875rem, 2vw, 1.5rem); line-height: 1.35; font-weight: 600; letter-spacing: -.01em; }
+    .pitch { padding-block: .5rem 1.125rem; }
+    .pitch h1 { max-width: 52rem; font-size: clamp(1.0625rem, 1.6vw, 1.25rem); line-height: 1.4; font-weight: 600; letter-spacing: -.01em; }
 
     #about { padding-block: 2.5rem; }
     #about h2 { margin-bottom: 1.25rem; }
@@ -30,20 +30,20 @@
     .profiles .links { margin-top: .5rem; }
     .profiles a { display: block; padding-block: .4rem; font-weight: 500; }
 
-    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
     .card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
-    .body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 1.125rem; }
-    .title { display: flex; align-items: center; gap: .75rem; margin-bottom: .75rem; }
-    .title img { width: 44px; height: 44px; border-radius: var(--radius); }
+    .body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 1rem; }
+    .title { display: flex; align-items: center; gap: .75rem; margin-bottom: .5rem; }
+    .title img { width: 40px; height: 40px; border-radius: var(--radius); }
     .platform { color: var(--soft); font-size: .8125rem; line-height: 1.5; }
-    .sum { font-size: .9375rem; line-height: 1.5; font-weight: 500; }
-    .sum + p { margin-top: .4rem; color: var(--soft); font-size: .875rem; line-height: 1.5; }
-    .button { margin-top: auto; padding: .55rem 1rem; border-radius: 8px; background: var(--gold); color: var(--ink); font-size: .9375rem; font-weight: 600; text-decoration: none; }
+    .sum { font-size: .9375rem; line-height: 1.4; font-weight: 500; }
+    .sum + p { margin-top: .3rem; color: var(--soft); font-size: .875rem; line-height: 1.45; }
+    .button { margin-top: auto; padding: .45rem .9rem; border-radius: 8px; background: var(--gold); color: var(--ink); font-size: .9375rem; font-weight: 600; text-decoration: none; }
     .button:hover { background: #ffd06a; }
-    .gap { height: 1rem; }
-    .shots { display: flex; justify-content: center; gap: .75rem; height: 10rem; padding: .875rem .875rem 0; overflow: hidden; border-bottom: 1px solid var(--line); background: #e8efed; }
+    .gap { height: .75rem; }
+    .shots { display: flex; justify-content: center; gap: .75rem; height: 7.5rem; padding: .75rem .75rem 0; overflow: hidden; border-bottom: 1px solid var(--line); background: #e8efed; }
     .shots img { width: 6.5rem; height: auto; align-self: flex-start; border: 1px solid var(--line); border-radius: var(--radius); }
-    .map { width: 100%; height: 10rem; object-fit: cover; object-position: left top; border-bottom: 1px solid var(--line); }
+    .map { width: 100%; height: 7.5rem; object-fit: cover; object-position: left top; border-bottom: 1px solid var(--line); }
 
     .pair { display: grid; grid-template-columns: 2fr 3fr; gap: 1.25rem; }
     .pair section { display: flex; flex-direction: column; }
@@ -63,7 +63,7 @@
     @media (max-width: 760px) {
       .hero { background-image: url(assets/population-punjab-small.webp); }
       .hero .shade { background: rgb(14 58 56 / .86); }
-      .pitch { padding-block: .75rem 1.5rem; }
+      .pitch { padding-block: .4rem 1.125rem; }
       #about { padding-block: 2.25rem; }
       .facts, .cards, .pair { grid-template-columns: 1fr; }
       .col { display: contents; }
