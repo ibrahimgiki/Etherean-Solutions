@@ -7,44 +7,34 @@
   <meta name="description" content="Video tutorials by Muhammad Ibrahim on maps and GIS, Android development in Kotlin, AI and machine learning.">
   <link rel="canonical" href="https://www.ethereansolutions.com/videos.html">
   <link rel="icon" href="assets/geotally.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
   <style>
-    @font-face { font-family: Archivo; src: url(assets/archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
-    :root { --ink: #12302f; --soft: #4b6663; --green: #0e5a50; --deep: #0e3a38; --gold: #f0b73c; --line: #cfdcd9; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font: 400 1.0625rem/1.55 Archivo, system-ui, sans-serif; color: var(--ink); background: #fff; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
-    h1, h2, p { margin: 0; }
-    a { color: var(--green); text-underline-offset: .18em; }
-    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
-    .top { background: var(--deep); color: #fff; }
-    .top .wrap { padding-block: 1.25rem 1.75rem; }
-    .top a { color: #fff; }
-    .name { font-size: 1.15rem; font-weight: 700; font-stretch: 112%; }
-    .name a { text-decoration: none; }
-    h1 { margin-top: 1rem; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.05; font-weight: 750; font-stretch: 82%; }
-    .intro { margin-top: .5rem; max-width: 46rem; }
-    section { padding: 1.75rem 0; border-bottom: 1px solid var(--line); }
+    .pitch { padding-block: 2rem 2.5rem; }
+    .lead a { color: #fff; }
+    section { padding-block: 2.5rem; border-bottom: 1px solid var(--line); }
     section:last-child { border-bottom: 0; }
-    h2 { margin-bottom: .9rem; font-size: 1.6rem; line-height: 1.15; font-weight: 700; font-stretch: 88%; }
-    .videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 1.25rem; font-size: 1rem; }
-    .videos a { display: block; color: var(--ink); font-weight: 600; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
-    .videos a:hover { text-decoration: underline; }
-    .thumb { position: relative; display: block; margin-bottom: .6rem; }
-    .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; background: var(--line); }
-    .time { position: absolute; right: .4rem; bottom: .4rem; padding: .1rem .35rem; border-radius: 3px; background: rgb(14 58 56 / .9); color: #fff; font-size: .8rem; }
-    .shorts { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
+    .shorts { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); }
     .shorts img { aspect-ratio: 9 / 16; }
-    footer.wrap { border-top: 1px solid var(--line); padding-block: 1.25rem 1.75rem; color: var(--soft); }
-    @media (max-width: 700px) {
-      .videos { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: 1rem; font-size: .95rem; }
-    }
+    @media (max-width: 700px) { section { padding-block: 2rem; } }
   </style>
 </head>
 <body>
   <header class="top"><div class="wrap">
-    <p class="name"><a href="/" target="_blank" rel="noopener">Etherean Solutions</a></p>
-    <h1>Videos</h1>
-    <p class="intro">Tutorials on maps and GIS, Android development, and AI. They open on YouTube, where you can also <a href="https://www.youtube.com/@ibrahimgiki" target="_blank" rel="noopener">visit the channel</a>.</p>
+    <div class="bar">
+      <a class="brand" href="/" target="_blank" rel="noopener">Etherean Solutions</a>
+      <nav aria-label="Main"><ul>
+        <li><a href="/" target="_blank" rel="noopener">Home</a></li>
+        <li><a href="/#about" target="_blank" rel="noopener">About</a></li>
+        <li><a href="/#apps" target="_blank" rel="noopener">Apps &amp; Projects</a></li>
+        <li><a href="/#research" target="_blank" rel="noopener">Research</a></li>
+        <li><a href="/#videos" target="_blank" rel="noopener">Videos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul></nav>
+    </div>
+    <div class="pitch">
+      <h1>Videos</h1>
+      <p class="lead">Tutorials on maps and GIS, Android development, and AI. They open on YouTube, where you can also <a href="https://www.youtube.com/@ibrahimgiki" target="_blank" rel="noopener">visit the channel</a>.</p>
+    </div>
   </div></header>
 
   <main class="wrap">
@@ -130,6 +120,15 @@
       </ul>
     </section>
   </main>
-  <footer class="wrap">Questions or ideas? Write to <a href="mailto:ethereansolutions@gmail.com">ethereansolutions@gmail.com</a>.</footer>
+  <footer id="contact"><div class="wrap">
+    <div class="contact">
+      <p>Questions or ideas? Write to <a href="mailto:ethereansolutions@gmail.com">ethereansolutions@gmail.com</a></p>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/ibrahimgiki" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://developers.google.com/profile/u/ibrahimgiki" target="_blank" rel="noopener">Google Developer Profile</a></li>
+        <li><a href="https://www.youtube.com/@ibrahimgiki" target="_blank" rel="noopener">YouTube</a></li>
+      </ul>
+    </div>
+  </div></footer>
 </body>
 </html>
